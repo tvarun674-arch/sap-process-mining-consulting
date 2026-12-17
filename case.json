@@ -1,0 +1,18 @@
+[
+  "Procurement process conformance",
+  "Reconstruct process variants from milestone hours since request. Flag skipped approvals, sequence reversals and conflicts between requester and approver. Zero approval hour means skipped.",
+  [
+    "requester",
+    "approver",
+    "approval_hour",
+    "receipt_hour",
+    "payment_hour"
+  ],
+  [
+    12,
+    12,
+    4,
+    26,
+    80
+  ]
+]
